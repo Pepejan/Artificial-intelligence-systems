@@ -1,0 +1,17 @@
+experiment,model,params,val_loss,val_loss_per_char,best_iter,train_min,section,setting,inference_s,accuracy,f1_macro
+v1_bpe8k_ctx64_L4,minigpt_v1.pt,1824000,5.9611,1.8745,999.0,19.1,3_minigpt,,,,
+v2_bpe8k_ctx128_L4,minigpt_v2.pt,1832192,5.8111,1.8273,999.0,44.0,3_minigpt,,,,
+v3_bpe16k_ctx64_L4,minigpt_v3.pt,2848000,6.4424,1.7939,999.0,31.4,3_minigpt,,,,
+v4_bpe8k_ctx64_L8,minigpt_v4.pt,2615552,6.0108,1.8901,999.0,28.9,3_minigpt,,,,
+cardiffnlp/twitter-xlm-roberta-base-sentiment | база: argmax 3 класи,cardiffnlp/twitter-xlm-roberta-base-sentiment,278000000,,,,,5_sentiment,база: argmax 3 класи,7.707,0.8,0.817
+"cardiffnlp/twitter-xlm-roberta-base-sentiment | зміна 1: без neutral, margin=0",cardiffnlp/twitter-xlm-roberta-base-sentiment,278000000,,,,,5_sentiment,"зміна 1: без neutral, margin=0",7.707,0.8,0.798
+"cardiffnlp/twitter-xlm-roberta-base-sentiment | зміна 2: без neutral, margin=+0.2",cardiffnlp/twitter-xlm-roberta-base-sentiment,278000000,,,,,5_sentiment,"зміна 2: без neutral, margin=+0.2",7.707,0.85,0.85
+"cardiffnlp/twitter-xlm-roberta-base-sentiment | зміна 3: без neutral, margin=-0.2",cardiffnlp/twitter-xlm-roberta-base-sentiment,278000000,,,,,5_sentiment,"зміна 3: без neutral, margin=-0.2",7.707,0.8,0.798
+lxyuan/distilbert-base-multilingual-cased-sentiments-student | база: argmax 3 класи,lxyuan/distilbert-base-multilingual-cased-sentiments-student,135300000,,,,,5_sentiment,база: argmax 3 класи,1.063,0.65,0.658
+"lxyuan/distilbert-base-multilingual-cased-sentiments-student | зміна 1: без neutral, margin=0",lxyuan/distilbert-base-multilingual-cased-sentiments-student,135300000,,,,,5_sentiment,"зміна 1: без neutral, margin=0",1.063,0.7,0.688
+"lxyuan/distilbert-base-multilingual-cased-sentiments-student | зміна 2: без neutral, margin=+0.2",lxyuan/distilbert-base-multilingual-cased-sentiments-student,135300000,,,,,5_sentiment,"зміна 2: без neutral, margin=+0.2",1.063,0.6,0.56
+"lxyuan/distilbert-base-multilingual-cased-sentiments-student | зміна 3: без neutral, margin=-0.2",lxyuan/distilbert-base-multilingual-cased-sentiments-student,135300000,,,,,5_sentiment,"зміна 3: без neutral, margin=-0.2",1.063,0.8,0.8
+tabularisai/multilingual-sentiment-analysis | база: argmax 3 класи,tabularisai/multilingual-sentiment-analysis,135300000,,,,,5_sentiment,база: argmax 3 класи,1.068,0.75,0.789
+"tabularisai/multilingual-sentiment-analysis | зміна 1: без neutral, margin=0",tabularisai/multilingual-sentiment-analysis,135300000,,,,,5_sentiment,"зміна 1: без neutral, margin=0",1.068,0.8,0.8
+"tabularisai/multilingual-sentiment-analysis | зміна 2: без neutral, margin=+0.2",tabularisai/multilingual-sentiment-analysis,135300000,,,,,5_sentiment,"зміна 2: без neutral, margin=+0.2",1.068,0.8,0.798
+"tabularisai/multilingual-sentiment-analysis | зміна 3: без neutral, margin=-0.2",tabularisai/multilingual-sentiment-analysis,135300000,,,,,5_sentiment,"зміна 3: без neutral, margin=-0.2",1.068,0.8,0.8
