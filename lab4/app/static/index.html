@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TestForge — генератор pytest-тестів</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">⚒</span>
+    <div>
+      <h1>TestForge</h1>
+      <p>pytest-тести до вашого коду — на локальній моделі, без хмари</p>
+    </div>
+  </div>
+  <div id="status" class="status" title="Стан локальної моделі">
+    <span class="dot"></span><span id="status-text">перевіряю модель…</span>
+  </div>
+</header>
+
+<main>
+  <section class="panel">
+    <div class="panel-head">
+      <h2>1. Ваш код</h2>
+      <select id="examples" aria-label="Приклади">
+        <option value="">Приклади…</option>
+      </select>
+    </div>
+    <textarea id="code" spellcheck="false" placeholder="Вставте сюди функцію на Python…"></textarea>
+    <div class="actions">
+      <button id="generate" class="primary">Згенерувати тести</button>
+      <button id="stop" class="ghost" hidden>Зупинити</button>
+      <span id="code-info" class="muted"></span>
+    </div>
+  </section>
+
+  <section class="panel">
+    <div class="panel-head">
+      <h2>2. Тести</h2>
+      <div class="head-buttons">
+        <button id="copy" class="ghost small" disabled>Копіювати</button>
+        <button id="download" class="ghost small" disabled>Завантажити .py</button>
+      </div>
+    </div>
+    <pre id="tests" class="code-out"><span class="muted">Тут стрімінгом з'являться тести.</span></pre>
+    <div id="stats" class="muted small-text"></div>
+    <div id="warning" class="alert warn" hidden></div>
+    <div class="actions">
+      <button id="run" class="primary" disabled>Запустити pytest</button>
+      <button id="fix" class="ghost" disabled title="Надіслати моделі вивід pytest, щоб вона виправила тести">Виправити за виводом pytest</button>
+    </div>
+  </section>
+
+  <section class="panel wide" id="result-panel" hidden>
+    <div class="panel-head">
+      <h2>3. Результат прогону</h2>
+      <div id="badges" class="badges"></div>
+    </div>
+    <p id="result-hint" class="muted"></p>
+    <pre id="result" class="code-out small"></pre>
+  </section>
+
+  <div id="error" class="alert error" hidden></div>
+</main>
+
+<footer class="muted">
+  Модель працює локально через OpenAI-сумісний API. Згенеровані тести можуть помилятися: тест, що впав, означає
+  або баг у вашому коді, або помилку моделі в очікуваному значенні — перевіряйте.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

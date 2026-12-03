@@ -1,0 +1,6 @@
+# Qwen3-4B-Instruct-2507 (Q4_K_M) під GTX 1650 (4 GB VRAM).
+# Сервер запускати з OLLAMA_FLASH_ATTENTION=1 і OLLAMA_KV_CACHE_TYPE=q8_0:
+# flash attention зменшує робочі буфери, а q8-KV-кеш удвічі менший за fp16.
+#   ollama create qwen3-4b-testforge -f Modelfile
+FROM qwen3:4b-instruct-2507-q4_K_M
+PARAMETER num_ctx 4096
