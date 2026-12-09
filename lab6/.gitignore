@@ -1,0 +1,11 @@
+# Завантажені PDF демо-ноутбуків (джерело: docs.ztu.edu.ua)
+ztu_pdfs/
+# Кеш ембедингів і векторні індекси не додаємо
+rag_cache/
+*.faiss
+*.npy
+.gradio/
+__pycache__/
+.ipynb_checkpoints/
+# Оригінальний архів демо-матеріалів
+07-rag-demo/
